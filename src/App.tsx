@@ -335,12 +335,18 @@ function App() {
             {/* VAIVÉN */}
             <article className="project-card">
 
-              <div className="project-visual real-project-visual">
-                <img
-                  src="/images/vaiven.jpeg"
-                  alt="Captura real de la web Vaivén"
-                />
-              </div>
+             <div className="project-visual real-project-visual">
+  <img
+    src="/images/vaiven.png"
+    alt="Captura de la maqueta web de Vaivén"
+    style={{
+      display: "block",
+      width: "100%",
+      height: "100%",
+      objectFit: "cover"
+    }}
+  />
+</div>
 
               <div className="project-info">
                 <span className="project-category">
@@ -350,10 +356,7 @@ function App() {
                 <h3>Vaivén – Propuesta digital</h3>
 
                 <p>
-                  Proyecto colaborativo de desarrollo web relacionado
-                  con una propuesta digital sobre salud mental.
-                  Una experiencia que combina diseño, contenidos
-                  informativos y desarrollo web.
+                  Proyecto colaborativo."Unimos la experiencia clínica en salud mental, la vocación educativa y el talento en desarrollo de videojuegos para romper estigmas."
                 </p>
 
                 <div className="project-tags">
@@ -364,14 +367,17 @@ function App() {
                 </div>
 
                 <div className="project-actions">
-                  <a
-                    href="https://thriving-chaja-92d4a6.netlify.app/"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project-link"
-                  >
-                    Ver propuesta online ↗
-                  </a>
+                 <a
+  href="https://thriving-chaja-92d4a6.netlify.app/"
+  target="_blank"
+  rel="noreferrer"
+  className="project-link"
+>
+  Ver maqueta de la propuesta ↗
+</a>
+<span className="private-project">
+  Demo · Proyecto no publicado en producción
+</span>
 
                   <span className="private-project">
                     Código fuente privado
