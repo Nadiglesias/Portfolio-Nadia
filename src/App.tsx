@@ -30,6 +30,7 @@ function App() {
         {/* INICIO */}
         <section className="hero" id="inicio">
           <div className="hero-content">
+
             <span className="availability">
               <span className="availability-dot"></span>
               Disponible para nuevas oportunidades
@@ -38,7 +39,7 @@ function App() {
             <p className="intro">¡Hola! Soy Nadia Iglesias</p>
 
             <h1>
-              Desarrolladora
+              Desarrolladora{' '}
               <span>Frontend Junior.</span>
             </h1>
 
@@ -66,7 +67,16 @@ function App() {
               >
                 GitHub ↗
               </a>
+
+              <a
+                href="https://www.linkedin.com/in/nadia-iglesias-7ab8171b6/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn ↗
+              </a>
             </div>
+
           </div>
 
           <div className="hero-image">
@@ -84,6 +94,7 @@ function App() {
 
         {/* SOBRE MÍ */}
         <section className="about" id="sobre-mi">
+
           <div className="section-heading">
             <span className="section-label">
               CONÓCEME UN POCO MÁS
@@ -95,6 +106,7 @@ function App() {
           </div>
 
           <div className="about-content">
+
             <div className="about-text">
               <h3>¡Encantada de conocerte!</h3>
 
@@ -138,11 +150,13 @@ function App() {
                 <span>Trabajo en equipo</span>
               </div>
             </div>
+
           </div>
         </section>
 
         {/* HABILIDADES */}
         <section className="skills" id="habilidades">
+
           <div className="section-heading">
             <span className="section-label">
               MI CAJA DE HERRAMIENTAS
@@ -159,6 +173,7 @@ function App() {
           </div>
 
           <div className="skills-grid">
+
             <div className="skill-card">
               <div className="skill-icon">⌘</div>
               <h3>Frontend</h3>
@@ -207,11 +222,13 @@ function App() {
                 <span>VS Code</span>
               </div>
             </div>
+
           </div>
         </section>
 
         {/* PROYECTOS */}
         <section className="projects" id="proyectos">
+
           <div className="section-heading">
             <span className="section-label">MI TRABAJO</span>
 
@@ -230,9 +247,10 @@ function App() {
 
             {/* DAVANTDENT */}
             <article className="project-card">
+
               <div className="project-visual real-project-visual">
                 <img
-                  src="/images/davantdent.png"
+                  src="/images/davantdent.jpeg"
                   alt="Captura real de la aplicación DavantDent"
                 />
               </div>
@@ -272,9 +290,10 @@ function App() {
 
             {/* TIENDA DE ZAPATILLAS */}
             <article className="project-card">
+
               <div className="project-visual real-project-visual">
                 <img
-                  src="/images/tienda-zapatillas.png"
+                  src="/images/tienda-zapatillas.jpeg"
                   alt="Captura real de la tienda online de zapatillas"
                 />
               </div>
@@ -315,9 +334,10 @@ function App() {
 
             {/* VAIVÉN */}
             <article className="project-card">
+
               <div className="project-visual real-project-visual">
                 <img
-                  src="/images/vaiven.png"
+                  src="/images/vaiven.jpeg"
                   alt="Captura real de la web Vaivén"
                 />
               </div>
@@ -330,9 +350,10 @@ function App() {
                 <h3>Vaivén – Propuesta digital</h3>
 
                 <p>
-                  Participación en el desarrollo colaborativo de una web
-                  de soporte para un videojuego sobre salud mental, con
-                  contenidos informativos, personajes, capítulos y mecánicas.
+                  Proyecto colaborativo de desarrollo web relacionado
+                  con una propuesta digital sobre salud mental.
+                  Una experiencia que combina diseño, contenidos
+                  informativos y desarrollo web.
                 </p>
 
                 <div className="project-tags">
@@ -364,6 +385,7 @@ function App() {
 
         {/* FORMACIÓN */}
         <section className="education" id="formacion">
+
           <div className="section-heading">
             <span className="section-label">MI RECORRIDO</span>
 
@@ -372,39 +394,54 @@ function App() {
             </h2>
           </div>
 
-          
-<div className="education-list">
+          <div className="education-list">
 
-  <article className="education-item">
-    <span className="education-year">2025 – ACTUALIDAD</span>
-    <div>
-      <h3>Grado Superior en Desarrollo de Aplicaciones Web</h3>
-      <p>MEDAC – Davante · En prácticas</p>
-    </div>
-  </article>
+            <article className="education-item">
+              <span className="education-year">
+                2025 – ACTUALIDAD
+              </span>
 
-  <article className="education-item">
-    <span className="education-year">2022 – 2024</span>
-    <div>
-      <h3>Máster en Innovación Educativa</h3>
-      <p>Universidad de La Rioja</p>
-    </div>
-  </article>
+              <div>
+                <h3>
+                  Grado Superior en Desarrollo de Aplicaciones Web
+                </h3>
+                <p>MEDAC – Davante · En prácticas</p>
+              </div>
+            </article>
 
-  <article className="education-item">
-    <span className="education-year">2016 – 2020</span>
-    <div>
-      <h3>Grado en Educación Primaria</h3>
-      <p>Universidad de Huelva</p>
-    </div>
-  </article>
-</div>
+            <article className="education-item">
+              <span className="education-year">
+                2022 – 2024
+              </span>
+
+              <div>
+                <h3>Máster en Innovación Educativa</h3>
+                <p>Universidad de La Rioja</p>
+              </div>
+            </article>
+
+            <article className="education-item">
+              <span className="education-year">
+                2016 – 2020
+              </span>
+
+              <div>
+                <h3>Grado en Educación Primaria</h3>
+                <p>Universidad de Huelva</p>
+              </div>
+            </article>
+
+          </div>
         </section>
 
         {/* CONTACTO */}
         <section className="contact" id="contacto">
+
           <div className="contact-panel">
-            <span className="section-label">¿HABLAMOS?</span>
+
+            <span className="section-label">
+              ¿HABLAMOS?
+            </span>
 
             <h2>
               Construyamos algo <span>juntos.</span>
@@ -416,6 +453,7 @@ function App() {
             </p>
 
             <div className="contact-actions">
+
               <a
                 href="mailto:nadia.id10@hotmail.com"
                 className="primary-button"
@@ -429,15 +467,26 @@ function App() {
                 rel="noreferrer"
                 className="secondary-button"
               >
-                Mi GitHub ↗
+                GitHub ↗
               </a>
+
               <a
-  href="/cv-nadia-iglesias.pdf"
-  download="CV-Nadia-Iglesias.pdf"
-  className="secondary-button"
->
-  Descargar mi CV ↓
-</a>
+                href="https://www.linkedin.com/in/nadia-iglesias-7ab8171b6/"
+                target="_blank"
+                rel="noreferrer"
+                className="secondary-button"
+              >
+                LinkedIn ↗
+              </a>
+
+              <a
+                href="/cv-nadia-iglesias.pdf"
+                download="CV-Nadia-Iglesias.pdf"
+                className="secondary-button"
+              >
+                Descargar mi CV ↓
+              </a>
+
             </div>
           </div>
         </section>
@@ -446,6 +495,7 @@ function App() {
 
       {/* PIE DE PÁGINA */}
       <footer className="site-footer">
+
         <a href="#inicio" className="logo">
           Nadia<span>.</span>
         </a>
@@ -454,13 +504,24 @@ function App() {
           © {new Date().getFullYear()} Nadia Iglesias · Portfolio personal
         </p>
 
-        <a
-          href="https://github.com/Nadiglesias"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub ↗
-        </a>
+        <div className="footer-social">
+          <a
+            href="https://github.com/Nadiglesias"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/nadia-iglesias-7ab8171b6/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
+
       </footer>
 
     </div>
