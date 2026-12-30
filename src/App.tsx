@@ -250,7 +250,7 @@ function App() {
 
               <div className="project-visual real-project-visual">
                 <img
-                  src="/images/davantdent.jpeg"
+                  src="/images/davantdent.png"
                   alt="Captura real de la aplicación DavantDent"
                 />
               </div>
@@ -293,7 +293,7 @@ function App() {
 
               <div className="project-visual real-project-visual">
                 <img
-                  src="/images/tienda-zapatillas.jpeg"
+                  src="/images/tienda-zapatillas.png"
                   alt="Captura real de la tienda online de zapatillas"
                 />
               </div>
